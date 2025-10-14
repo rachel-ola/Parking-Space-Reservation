@@ -1,0 +1,11 @@
+[project]
+name = "parking"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.reservation]
+path = "contracts/reservation.clar"
+depends_on = []
